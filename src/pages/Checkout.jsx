@@ -58,7 +58,7 @@ export default function Checkout() {
           navigate('/allorders');
         }
       } else {
-        const returnUrl = window.location.origin;
+        const returnUrl = `${window.location.origin}${import.meta.env.BASE_URL.replace(/\/$/, '')}`;
         const { data } = await api.post(
           `/orders/checkout-session/${cartId}?url=${returnUrl}`,
           { shippingAddress }
