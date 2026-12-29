@@ -39,7 +39,6 @@ export function AuthProvider({ children }) {
         setUserData({ name: data.decoded.name, role: data.decoded.role });
       }
     } catch (err) {
-      // Token expired or invalid
       if (err.response?.status === 401) {
         logout();
       }

@@ -31,7 +31,6 @@ export default function Profile() {
       const { data } = await api.get('/addresses');
       setAddresses(data.data || []);
     } catch (err) {
-      // ignore if empty
     }
   }
 

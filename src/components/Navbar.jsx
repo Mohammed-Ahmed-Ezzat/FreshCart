@@ -19,7 +19,6 @@ export default function Navbar() {
         const { data } = await api.get('/categories?limit=6');
         setCategories(data.data || []);
       } catch (err) {
-        // ignore
       }
     }
     loadNavCategories();

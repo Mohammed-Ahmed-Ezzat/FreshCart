@@ -21,7 +21,6 @@ export default function Checkout() {
         const { data } = await api.get('/addresses');
         setSavedAddresses(data.data || []);
       } catch (err) {
-        // ignore if none
       }
     }
     loadAddresses();
