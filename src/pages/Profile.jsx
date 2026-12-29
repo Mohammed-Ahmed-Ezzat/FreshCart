@@ -224,7 +224,7 @@ export default function Profile() {
                     className="form-control"
                     value={phone}
                     onChange={(e) => setPhone(e.target.value)}
-                    placeholder="01012345678"
+                    placeholder="01125296350"
                   />
                 </div>
                 <button disabled={infoLoading} className="btn btn-main">

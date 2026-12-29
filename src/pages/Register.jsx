@@ -55,7 +55,7 @@ export default function Register() {
     }
 
     if (!/^01[0125][0-9]{8}$/.test(formData.phone)) {
-      newErrors.phone = 'Enter a valid Egyptian phone number (e.g. 01012345678)';
+      newErrors.phone = 'Enter a valid Egyptian phone number (e.g. 01125296350)';
     }
 
     if (!agreeTerms) {
@@ -247,7 +247,7 @@ export default function Register() {
                   className="form-control"
                   value={formData.phone}
                   onChange={handleChange}
-                  placeholder="01012345678"
+                  placeholder="01125296350"
                 />
                 {errors.phone && <small className="text-danger">{errors.phone}</small>}
               </div>

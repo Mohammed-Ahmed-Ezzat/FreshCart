@@ -68,16 +68,20 @@ export default function Footer() {
 
             <div className="d-flex flex-column gap-2 small mb-3">
               <div>
-                <i className="fa-solid fa-phone text-main me-2"></i>
-                +1 (800) 123-4567
+                <a href="tel:01125296350" className="text-secondary">
+                  <i className="fa-solid fa-phone text-main me-2"></i>
+                  01125296350
+                </a>
               </div>
               <div>
-                <i className="fa-regular fa-envelope text-main me-2"></i>
-                support@freshcart.com
+                <a href="mailto:mohammedahmedezzat.2004@gmail.com" className="text-secondary">
+                  <i className="fa-regular fa-envelope text-main me-2"></i>
+                  mohammedahmedezzat.2004@gmail.com
+                </a>
               </div>
               <div>
                 <i className="fa-solid fa-location-dot text-main me-2"></i>
-                123 Commerce Street, New York, NY 10001
+                Sohag, Egypt
               </div>
             </div>
 

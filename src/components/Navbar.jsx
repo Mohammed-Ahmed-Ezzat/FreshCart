@@ -55,13 +55,13 @@ export default function Navbar() {
           </div>
 
           <div className="d-flex align-items-center gap-3">
-            <a href="tel:+18001234567" className="text-muted">
+            <a href="tel:01125296350" className="text-muted">
               <i className="fa-solid fa-phone me-1"></i>
-              +1 (800) 123-4567
+              01125296350
             </a>
-            <a href="mailto:support@freshcart.com" className="text-muted">
+            <a href="mailto:mohammedahmedezzat.2004@gmail.com" className="text-muted">
               <i className="fa-regular fa-envelope me-1"></i>
-              support@freshcart.com
+              mohammedahmedezzat.2004@gmail.com
             </a>
             <span className="text-secondary">|</span>
             {userToken ? (

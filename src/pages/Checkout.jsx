@@ -137,7 +137,7 @@ export default function Checkout() {
                 <input
                   type="tel"
                   className="form-control"
-                  placeholder="01012345678"
+                  placeholder="01125296350"
                   value={phone}
                   onChange={(e) => setPhone(e.target.value)}
                 />
@@ -148,7 +148,7 @@ export default function Checkout() {
                 <input
                   type="text"
                   className="form-control"
-                  placeholder="Cairo, Giza, Alexandria..."
+                  placeholder="Sohag, Cairo, Alexandria..."
                   value={city}
                   onChange={(e) => setCity(e.target.value)}
                 />
