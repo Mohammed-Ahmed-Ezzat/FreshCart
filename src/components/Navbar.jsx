@@ -86,11 +86,37 @@ export default function Navbar() {
       </div>
 
       <nav className="navbar navbar-expand-lg bg-white py-2 border-bottom sticky-top shadow-sm">
-        <div className="container gap-3">
+        <div className="container gap-2 gap-lg-3">
           <Link className="navbar-brand fw-bold d-flex align-items-center gap-2 fs-4 mb-0" to="/">
             <i className="fa-solid fa-cart-shopping text-main"></i>
             <span>FreshCart</span>
           </Link>
+
+          <div className="d-flex align-items-center gap-3 ms-auto d-lg-none">
+            <Link to="/wishlist" className="position-relative text-dark fs-5" title="Wishlist">
+              <i className="fa-regular fa-heart"></i>
+              {wishlistIds.length > 0 && (
+                <span
+                  className="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger"
+                  style={{ fontSize: '10px' }}
+                >
+                  {wishlistIds.length}
+                </span>
+              )}
+            </Link>
+
+            <Link to="/cart" className="position-relative text-dark fs-5 me-1" title="Cart">
+              <i className="fa-solid fa-cart-shopping"></i>
+              {cartCount > 0 && (
+                <span
+                  className="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-main"
+                  style={{ fontSize: '10px' }}
+                >
+                  {cartCount}
+                </span>
+              )}
+            </Link>
+          </div>
 
           <button
             className="navbar-toggler"
@@ -189,7 +215,11 @@ export default function Navbar() {
                 </div>
               </Link>
 
-              <Link to="/wishlist" className="position-relative text-dark fs-5" title="Wishlist">
+              <Link
+                to="/wishlist"
+                className="position-relative text-dark fs-5 d-none d-lg-inline-block"
+                title="Wishlist"
+              >
                 <i className="fa-regular fa-heart"></i>
                 {wishlistIds.length > 0 && (
                   <span
@@ -201,7 +231,11 @@ export default function Navbar() {
                 )}
               </Link>
 
-              <Link to="/cart" className="position-relative text-dark fs-5 me-1" title="Cart">
+              <Link
+                to="/cart"
+                className="position-relative text-dark fs-5 me-1 d-none d-lg-inline-block"
+                title="Cart"
+              >
                 <i className="fa-solid fa-cart-shopping"></i>
                 {cartCount > 0 && (
                   <span
